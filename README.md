@@ -2,7 +2,6 @@
 
 ## Software Engineer | Full-Stack Developer | AI Application Engineer
 
-📍 Sudbury, Ontario, Canada  
 🎓 MSc Computational Sciences @ Laurentian University  
 🔗 Portfolio: https://prajapatiayush.vercel.app/  
 🔗 LinkedIn: https://www.linkedin.com/in/ayushp2563  
